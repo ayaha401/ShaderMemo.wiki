@@ -1,1 +1,2 @@
-Welcome to the ShaderMemo wiki!
+# 正規化
+
