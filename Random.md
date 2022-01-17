@@ -6,7 +6,7 @@ float rand(float n)
 }
 ```
 
-2次元ノイズ : 参考:[https://thebookofshaders.com/10/?lan=jp]
+2次元ノイズ : https://thebookofshaders.com/10/?lan=jp
 ```hlsl
 float random (vec2 st) 
 {
