@@ -10,6 +10,14 @@ float rand(float n)
 ```hlsl
 float rand (vec2 st) 
 {
-    return fract(sin(dot(st.xy, vec2(12.9898, 78.233))) * 43758.5453123);
+    return frac(sin(dot(st.xy, vec2(12.9898, 78.233))) * 43758.5453123);
 }
+```
+
+3次元ノイズ : [参考](http://wordpress.notargs.com/blog/blog/2016/07/12/)
+```hlsl
+    float rand3(float3 co)
+    {
+        return frac(sin(dot(co.xyz, float3(12.9898, 78.233, 56.787))) * 43758.5453);
+    }
 ```
