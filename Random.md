@@ -1,4 +1,4 @@
-1次元ノイズ
+1次元ノイズ : [The Book of Shaders](https://thebookofshaders.com/10/?lan=jp)
 ```hlsl
 float rand(float n)
 {
@@ -6,9 +6,9 @@ float rand(float n)
 }
 ```
 
-2次元ノイズ : https://thebookofshaders.com/10/?lan=jp
+2次元ノイズ : [The Book of Shaders](https://thebookofshaders.com/10/?lan=jp)
 ```hlsl
-float random (vec2 st) 
+float rand (vec2 st) 
 {
     return fract(sin(dot(st.xy, vec2(12.9898, 78.233))) * 43758.5453123);
 }
