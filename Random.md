@@ -16,8 +16,8 @@ float rand (vec2 st)
 
 3次元ノイズ : [参考](http://wordpress.notargs.com/blog/blog/2016/07/12/)
 ```hlsl
-    float rand3(float3 co)
-    {
-        return frac(sin(dot(co.xyz, float3(12.9898, 78.233, 56.787))) * 43758.5453);
-    }
+float rand3(float3 co)
+{
+    return frac(sin(dot(co.xyz, float3(12.9898, 78.233, 56.787))) * 43758.5453);
+}
 ```
