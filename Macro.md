@@ -1,0 +1,8 @@
+# Texture
+```hlsl
+#define COMIC_SAMPLE_2D_ST(tex, samp, uv)      tex.Sample(samp, uv*tex##_ST.xy+tex##_ST.zw)
+
+
+// 使うとき
+float4 TexColor = COMIC_SAMPLE_2D_ST(_Texture, sampler_MainTex, i.uv.xy);
+```
