@@ -7,9 +7,16 @@ using UnityEditor;
 
 public class TestShaderGUI : ShaderGUI
 {
+    // MaterialPropertyを書く
+    MaterialProperty MainTex;
+    MaterialProperty Color;
+
     public override void OnGUI(MaterialEditor materialEditor, MaterialProperty[] Prop) 
     {
-        
+        var material = (Material)materialEditor.target;
+
+        // 初期状態のGUIを表示させる
+        // base.OnGUI (materialEditor, Prop);
     }
 }
 ```
