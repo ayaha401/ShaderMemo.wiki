@@ -1,4 +1,10 @@
 セットアップ(Shader)<br>
+```Shaderlab
+Shader "TestShader"
+{
+    CustomEditor "TestShaderGUI"
+}
+```
 
 セットアップ(C#)<br>
 ```c#
