@@ -1,4 +1,6 @@
-セットアップ<br>
+セットアップ(Shader)<br>
+
+セットアップ(C#)<br>
 ```c#
 using System.Collections;
 using System.Collections.Generic;
