@@ -6,3 +6,10 @@
 // 使うとき
 float4 TexColor = COMIC_SAMPLE_2D_ST(_Texture, sampler_MainTex, i.uv.xy);
 ```
+
+# プリプロセッサ
+#ifdef でor<br>
+できないらしいので#if definedを使う
+```hlsl
+#if defined(AAAA) || defined(BBBB)
+```
