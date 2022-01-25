@@ -33,5 +33,15 @@ public class TestShaderGUI : ShaderGUI
 ```
 
 # エラー
-<src = "https://user-images.githubusercontent.com/75297336/150925151-965993d6-5256-422d-b48f-88f69ffea358.png">
+<img src = "https://user-images.githubusercontent.com/75297336/150925151-965993d6-5256-422d-b48f-88f69ffea358.png" width="640px"><br>
 base.OnGUIで元のGUIを出した状態でさらに拡張しようとするとレイアウトがバグる(たぶん)
+```C#
+public override void OnGUI(MaterialEditor materialEditor, MaterialProperty[] Prop)
+{
+    // 元のGUIを表示
+    base.OnGUI (materialEditor, Prop);
+
+    // base.OnGUIしてるのにさらにテクスチャのoffsetを出そうとするとレイアウトが崩れる
+    materialEditor.TextureScaleOffsetProperty(MainTex);
+}
+```
