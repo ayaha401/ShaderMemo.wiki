@@ -25,6 +25,9 @@ public class TestShaderGUI : ShaderGUI
 
         // 初期状態のGUIを表示させる
         // base.OnGUI (materialEditor, Prop);
+
+        MainTex = FindProperty("_MainTex", Prop, false);
+        Color = FindProperty("_Color", Prop, false);
     }
 }
 ```
