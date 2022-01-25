@@ -33,4 +33,5 @@ public class TestShaderGUI : ShaderGUI
 ```
 
 # エラー
+<src = "https://user-images.githubusercontent.com/75297336/150925151-965993d6-5256-422d-b48f-88f69ffea358.png">
 base.OnGUIで元のGUIを出した状態でさらに拡張しようとするとレイアウトがバグる(たぶん)
