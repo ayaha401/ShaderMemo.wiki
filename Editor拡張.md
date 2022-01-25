@@ -1,4 +1,4 @@
-セットアップ(Shader)<br>
+# セットアップ(Shader)
 ```Shaderlab
 Shader "TestShader"
 {
@@ -6,7 +6,7 @@ Shader "TestShader"
 }
 ```
 
-セットアップ(C#)<br>
+# セットアップ(C#)
 ```c#
 using System.Collections;
 using System.Collections.Generic;
@@ -31,3 +31,6 @@ public class TestShaderGUI : ShaderGUI
     }
 }
 ```
+
+# エラー
+base.OnGUIで元のGUIを出した状態でさらに拡張しようとするとレイアウトがバグる(たぶん)
