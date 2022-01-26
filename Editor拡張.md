@@ -46,6 +46,7 @@ public override void OnGUI(MaterialEditor materialEditor, MaterialProperty[] Pro
 }
 ```
 
+<img src="https://user-images.githubusercontent.com/75297336/151112653-d84bc99a-2d13-4766-ab1d-6bd92807b8b6.png" width="640px"><br>
 Shader側でattributeを設定してさらにC#で拡張しようとするとレイアウトが重複する
 ```Shaderlab
 // Shader
