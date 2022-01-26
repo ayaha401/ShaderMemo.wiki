@@ -45,3 +45,20 @@ public override void OnGUI(MaterialEditor materialEditor, MaterialProperty[] Pro
     materialEditor.TextureScaleOffsetProperty(MainTex);
 }
 ```
+
+Shader側でattributeを設定してさらにC#で拡張しようとするとレイアウトが重複する
+```Shaderlab
+// Shader
+[Space]
+[Header(Toon)]
+[IntRange]_Cuts ("Toon Cuts", Range(1, 10)) = 3
+```
+
+```C#
+// C#
+CustomUI.Header("Toon");    // CustomUIは自作クラス
+using(new EditorGUILayout.VerticalScope("box"))
+{
+    materialEditor.ShaderProperty(Cuts, "Toon Cuts");
+}
+```
