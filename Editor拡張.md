@@ -30,6 +30,35 @@ public class TestShaderGUI : ShaderGUI
         Color = FindProperty("_Color", Prop, false);
     }
 }
+
+static class CustomUI
+{
+    private static Rect ShurikenUI(string title)
+    {
+        var style = new GUIStyle("ShurikenModuleTitle");
+        style.margin = new RectOffset(0, 0, 8, 0);
+        style.font = new GUIStyle(EditorStyles.boldLabel).font;
+        style.border = new RectOffset(15, 7, 4, 4);
+        style.fixedHeight = 22;
+        style.contentOffset = new Vector2(20f, -2f);
+        var rect = GUILayoutUtility.GetRect(16f, 22f, style);
+        GUI.Box(rect, title, style);
+
+        return rect;
+    }
+
+    public static void Header(string title)
+    {
+        ShurikenUI(title);
+    }
+
+    public static void TextureScaleOffset(MaterialEditor editor, MaterialProperty prop)
+    {
+        EditorGUI.indentLevel ++;
+        editor.TextureScaleOffsetProperty(prop);
+        EditorGUI.indentLevel --;
+    }
+}
 ```
 
 # エラー
