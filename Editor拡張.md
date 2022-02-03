@@ -28,6 +28,7 @@ public class TestShaderGUI : ShaderGUI
 
         MainTex = FindProperty("_MainTex", Prop, false);
         Color = FindProperty("_Color", Prop, false);
+        CustomUI.Header("Information");
     }
 }
 
