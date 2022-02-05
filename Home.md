@@ -1,5 +1,5 @@
-# Shader全般
-* [[全般]]
+# Shader用語
+* [[用語]]
 
 # UnityShader
 * [[BRP(surfaceShader)]]
