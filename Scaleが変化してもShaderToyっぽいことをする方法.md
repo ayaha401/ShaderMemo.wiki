@@ -1,3 +1,4 @@
+サンプル(https://github.com/ayaha401/UseObjectScaleInShader)
 ```HLSL
 struct v2f
 {
