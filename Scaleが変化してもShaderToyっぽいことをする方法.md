@@ -1,5 +1,6 @@
-サンプル(https://github.com/ayaha401/UseObjectScaleInShader)
+[サンプルコード](https://github.com/ayaha401/UseObjectScaleInShader)
 ```HLSL
+// 一部抜粋
 struct v2f
 {
     float2 uv : TEXCOORD0;
