@@ -37,3 +37,5 @@ i.uv=(i.uv*2.-i.scale)/min(i.scale.x,i.scale.y);
 vec2 uv=(gl_FragCoord.xy*2-resolution)/min(resolution.x, resolution.y);
 ```
 と同じ
+
+テクスチャを張りたかったら別でUV作る必要性多分ある
