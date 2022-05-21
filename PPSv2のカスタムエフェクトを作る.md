@@ -1,5 +1,6 @@
 ## PPSで使えるShaderを書く
 
+シェーダーをResourcesフォルダーに入れる必要性がある
 ```hlsl
 Shader "Custom/PPS_Dither"
 {
