@@ -2,6 +2,12 @@
 ```Shaderlab
 Shader "TestShader"
 {
+    Properties{}
+    SubShader
+    {
+        Pass{}
+    }
+
     CustomEditor "TestShaderGUI"
 }
 ```
