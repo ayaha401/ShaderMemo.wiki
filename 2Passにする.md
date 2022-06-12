@@ -1,0 +1,1 @@
+マルチパスしたいPassのLightModeを`SRPDefaultUnlit`に設定する
