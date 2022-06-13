@@ -15,6 +15,7 @@
 画面内に対応するライトが含まれたらキーワードが使用される
 
 # USE_SHAPE_LIGHT_TYPE_0
+LightingUtility.hlslの#define SHAPE_LIGHTでプロパティが追加される
 |追加されるプロパティ|値|
 |---|---|
 |_ShapeLightBlendFactors0|1,0,0,0|
@@ -22,6 +23,7 @@
 |_ShapeLightInvertedFilter0|0,0,0,0|
 
 # USE_SHAPE_LIGHT_TYPE_1
+LightingUtility.hlslの#define SHAPE_LIGHTでプロパティが追加される
 |追加されるプロパティ|値|
 |---|---|
 |_ShapeLightBlendFactors1|0,1,0,0|
@@ -29,6 +31,7 @@
 |_ShapeLightInvertedFilter1|0,0,0,0|
 
 # USE_SHAPE_LIGHT_TYPE_2
+LightingUtility.hlslの#define SHAPE_LIGHTでプロパティが追加される
 |追加されるプロパティ|値|
 |---|---|
 |_ShapeLightBlendFactors2|1,0,0,0|
@@ -36,6 +39,7 @@
 |_ShapeLightInvertedFilter2|0,0,0,0|
 
 # USE_SHAPE_LIGHT_TYPE_3
+LightingUtility.hlslの#define SHAPE_LIGHTでプロパティが追加される
 |追加されるプロパティ|値|
 |---|---|
 |_ShapeLightBlendFactors3|0,1,0,0|
