@@ -21,4 +21,24 @@
 |_ShapeLightMaskFilter0|0,0,0,0|
 |_ShapeLightInvertedFilter0|0,0,0,0|
 
+# USE_SHAPE_LIGHT_TYPE_1
+|追加されるプロパティ|値|
+|---|---|
+|_ShapeLightBlendFactors1|0,1,0,0|
+|_ShapeLightMaskFilter1|0,0,0,0|
+|_ShapeLightInvertedFilter1|0,0,0,0|
+
+# USE_SHAPE_LIGHT_TYPE_2
+|追加されるプロパティ|値|
+|---|---|
+|_ShapeLightBlendFactors2|1,0,0,0|
+|_ShapeLightMaskFilter2|1,0,0,0|
+|_ShapeLightInvertedFilter2|0,0,0,0|
+
+# USE_SHAPE_LIGHT_TYPE_3
+|追加されるプロパティ|値|
+|---|---|
+|_ShapeLightBlendFactors3|0,1,0,0|
+|_ShapeLightMaskFilter3|1,0,0,0|
+|_ShapeLightInvertedFilter3|0,0,0,0|
 
