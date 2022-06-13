@@ -12,4 +12,4 @@
 
 
 # メモ
-* [[USE_SHAPE_LIGHT_TYPE_0キーワードについて]]
+* [[USE_SHAPE_LIGHT_TYPEキーワードについて]]
