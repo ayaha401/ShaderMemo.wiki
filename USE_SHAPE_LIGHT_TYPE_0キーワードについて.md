@@ -14,4 +14,11 @@
 
 画面内に対応するライトが含まれたらキーワードが使用される
 
+# USE_SHAPE_LIGHT_TYPE_0
+|追加されるプロパティ|値|
+|---|---|
+|_ShapeLightBlendFactors0|1,0,0,0|
+|_ShapeLightMaskFilter0|0,0,0,0|
+|_ShapeLightInvertedFilter0|0,0,0,0|
+
 
