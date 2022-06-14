@@ -68,6 +68,40 @@ static class CustomUI
 }
 ```
 
+```C#
+// 横に一本線を入れる
+private void GUIPartition()
+{
+    GUI.color = Color.gray;
+    GUILayout.Box("", GUILayout.Height(2), GUILayout.ExpandWidth(true));
+    GUI.color = Color.white;
+}
+```
+
+```C#
+// バージョンとURLを表示
+private void Information()
+{
+    using (new EditorGUILayout.VerticalScope())
+    {
+        using (new EditorGUILayout.HorizontalScope())
+        {
+            EditorGUILayout.LabelField("Version");
+            EditorGUILayout.LabelField("Version " + version);
+        }
+
+        using (new EditorGUILayout.HorizontalScope())
+        {
+            EditorGUILayout.LabelField("How to use (Japanese)");
+            if (GUILayout.Button("How to use (Japanese)"))
+            {
+                System.Diagnostics.Process.Start("ここにURL");
+            }
+        }
+    }
+}
+```
+
 # エラー
 <img src = "https://user-images.githubusercontent.com/75297336/150925151-965993d6-5256-422d-b48f-88f69ffea358.png" width="640px"><br>
 base.OnGUIで元のGUIを出した状態でさらに拡張しようとするとレイアウトがバグる(たぶん)
