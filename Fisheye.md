@@ -22,20 +22,6 @@ void main(void)
     vec3 cUp=vec3(0,1,0);
     vec3 cSide=cross(cDir,cUp);
     vec3 ray=normalize(cSide*uv.x+cUp*uv.y+cDir*zfacter);
-    vec3 L=normalize(vec3(1));
-    vec3 col=vec3(0);
-    for(;i<64;i++)
-    {
-        vec3 rp=cPos+ray*hit;
-        dist=map(rp);
-        hit+=dist;
-        if(dist<eps)
-        {
-            vec3 N=makeN(rp);
-            float diff=dot(N,L);
-            col=vec3(1)*diff;
-        }
-    }
-    fragColor = vec4(col,1.);
+    // あとはレイマーチングのやり方
 }
 ```
