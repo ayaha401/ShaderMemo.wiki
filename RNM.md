@@ -5,6 +5,7 @@ Re-oriented Normal Mappingって言ってるところもある<br>
 
 |文字|意味|
 |---|---|
-|s|normal|
+|s|geometric normal|
+|t|base normal|
 |u|secondary norma|
 |r|reoriented normal|
