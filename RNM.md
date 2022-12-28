@@ -1,3 +1,5 @@
+法線情報をいい感じに正しく合成する手法？
+
 たぶんReoriented Norml Mapの略<br>
 Re-oriented Normal Mappingって言ってるところもある<br>
 [ShaderToy](https://www.shadertoy.com/view/4djSRG)<br>
@@ -10,3 +12,13 @@ Re-oriented Normal Mappingって言ってるところもある<br>
 |t|base normal|
 |u|secondary norma|
 |r|reoriented normal|
+
+```HLSL
+float3 Blend_RNM(float3 n1, float3 n2)
+{
+    float3 t = n1 * float3(-1, -1, 1) + float3(0, 0, 1);
+    float3 u = n2 * float3(-1, -1, 1);
+    float3 r = normalize(t*dot(t, u) - u*t.z);
+    return r;
+}
+```
