@@ -28,9 +28,9 @@ return r*0.5 + 0.5;
 // https://qiita.com/marv_kurushimay/items/7d49e503f69ba74df427
 float3 Blend_RNM(float3 n1, float3 n2)
 {
-    float3 t = n1 * float3(-1, -1, 1) + float3(0, 0, 1);
+    float3 t = n1 + float3(0, 0, 1);
     float3 u = n2 * float3(-1, -1, 1);
-    float3 r = normalize(t*dot(t, u) - u*t.z);
+    float3 r = (t / t.z) * dot(t, u) - u;
     return r;
 }
 ```
