@@ -13,7 +13,19 @@ Re-oriented Normal Mappingって言ってるところもある<br>
 |u|secondary norma|
 |r|reoriented normal|
 
+NormalMapの情報をアンパックしてからテクスチャに格納してる状態に戻す場合<br>
+[理解したツイート](https://twitter.com/ayaha__401/status/1608290359431380992?s=20&t=sA2Y4g9QFS9NYpXoYRqRIQ)
 ```HLSL
+// https://blog.selfshadow.com/publications/blending-in-detail/
+float3 t = tex2D(texBase,   uv).xyz*float3( 2,  2, 2) + float3(-1, -1,  0);
+float3 u = tex2D(texDetail, uv).xyz*float3(-2, -2, 2) + float3( 1,  1, -1);
+float3 r = t*dot(t, u)/t.z - u;
+return r*0.5 + 0.5;
+```
+
+上の手間を省いて使う場合
+```HLSL
+// https://qiita.com/marv_kurushimay/items/7d49e503f69ba74df427
 float3 Blend_RNM(float3 n1, float3 n2)
 {
     float3 t = n1 * float3(-1, -1, 1) + float3(0, 0, 1);
@@ -22,3 +34,5 @@ float3 Blend_RNM(float3 n1, float3 n2)
     return r;
 }
 ```
+
+
