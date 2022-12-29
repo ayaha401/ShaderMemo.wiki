@@ -30,7 +30,10 @@ float3 Blend_RNM(float3 n1, float3 n2)
 {
     float3 t = n1 + float3(0, 0, 1);
     float3 u = n2 * float3(-1, -1, 1);
-    float3 r = (t / t.z) * dot(t, u) - u;
+    float3 r = t*dot(t,u)/t.z-u;
+
+    // normalizeするならこうなる
+    float3 r = normalize(t*dot(t, u) - u*t.z);
     return r;
 }
 ```
