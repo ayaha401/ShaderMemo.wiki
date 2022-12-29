@@ -25,7 +25,7 @@ return r*0.5 + 0.5;
 
 上の手間を省いて使う場合
 ```HLSL
-// https://qiita.com/marv_kurushimay/items/7d49e503f69ba74df427
+// https://docs.unity3d.com/Packages/com.unity.shadergraph@6.9/manual/Normal-Blend-Node.html
 float3 Blend_RNM(float3 n1, float3 n2)
 {
     float3 t = n1 + float3(0, 0, 1);
