@@ -13,3 +13,9 @@ float4 TexColor = COMIC_SAMPLE_2D_ST(_Texture, sampler_MainTex, i.uv.xy);
 ```hlsl
 #if defined(AAAA) || defined(BBBB)
 ```
+
+# Deg2Rad
+```HLSL
+#define DEG2RAD 0.01745329251
+```
+PI/180 = 0.01745329251...
