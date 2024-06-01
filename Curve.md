@@ -1,3 +1,4 @@
+smoothStep
 ```glsl
 x*x*(3.0-2.0*x);
 ```
