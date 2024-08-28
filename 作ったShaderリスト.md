@@ -169,6 +169,18 @@ KodeLifeでレイマーチングをするためのテンプレート
 [CreatHLSLScript](https://github.com/ayaha401/CreatHLSLScript)<br>
 Unityで右クリックからHLSLを作れるようになるEditor拡張
 
+[URPShaderTemplates](https://github.com/ayaha401/URPShaderTemplates)<br>
+Shader書く時のテンプレートを生成する。一部スクリプトをGitHubから直接ダウンロードする
+
+[PreviewTextureMaker](https://github.com/ayaha401/PreviewTextureMaker)<br>
+Materialに設定されたShaderを利用してTextureを生成できるEditor拡張
+
+[TextureConverter](https://github.com/ayaha401/TextureConverter)<br>
+最大4枚のテクスチャをコンバートするEditor拡張
+
+[ShaderPropertyClassGenerator](https://github.com/ayaha401/ShaderPropertyClassGenerator)<br>
+UnityのShaderのPropertyからクラスを自動生成するEditor拡張
+
 # NEORT
 [bamboo](https://neort.io/art/c1gj6b43p9f8fetmut20?index=15&origin=my_profile)<br>
 テーマが『節』なので節を持った竹をレイマーチングで制作。 シェーダーを初めて3ヶ月の作品
