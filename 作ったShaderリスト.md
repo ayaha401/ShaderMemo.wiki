@@ -185,10 +185,10 @@ Materialに設定されたShaderを利用してTextureを生成できるEditor�
 UnityのShaderのPropertyからクラスを自動生成するEditor拡張
 
 # その他のC#
-[VRCComponentRemover](https://github.com/ayaha401/VRCComponentRemover)
+[VRCComponentRemover](https://github.com/ayaha401/VRCComponentRemover)<br>
 VRC用のアバターについたVRC関係のコンポーネントを全部消去する
 
-[PositionLerp](https://github.com/ayaha401/PositionLerp)
+[PositionLerp](https://github.com/ayaha401/PositionLerp)<br>
 オブジェクトの位置をスライダーの割合で移動させるスクリプト
 
 # NEORT
