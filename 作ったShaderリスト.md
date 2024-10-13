@@ -23,6 +23,9 @@ SDFをまとめたメソッド
 [Noise](https://github.com/ayaha401/Shader-Noise)<br>
 ノイズを作るためのメソッド
 
+[Prefab](https://github.com/ayaha401/Unity-PrefabUtility)<br>
+プレハブを扱うためのUtilityクラス
+
 # ShaderToy
 [adjust-circle-fade](https://www.shadertoy.com/view/l33XWr)<br>
 円のフェードを調整する
