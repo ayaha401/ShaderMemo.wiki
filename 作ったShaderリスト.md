@@ -23,7 +23,7 @@ SDFをまとめたメソッド
 [Noise](https://github.com/ayaha401/Shader-Noise)<br>
 ノイズを作るためのメソッド
 
-[Prefab](https://github.com/ayaha401/Unity-PrefabUtility)<br>
+[PrefabUtility](https://github.com/ayaha401/Unity-PrefabUtility)<br>
 プレハブを扱うためのUtilityクラス
 
 # ShaderToy
