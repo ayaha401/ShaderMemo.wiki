@@ -26,6 +26,9 @@ SDFをまとめたメソッド
 [PrefabUtility](https://github.com/ayaha401/Unity-PrefabUtility)<br>
 プレハブを扱うためのUtilityクラス
 
+[GameObjectUtility](https://github.com/ayaha401/Unity-GameObjectUtility)<br>
+GameObjectを扱うためのUtilityクラス
+
 # ShaderToy
 [adjust-circle-fade](https://www.shadertoy.com/view/l33XWr)<br>
 円のフェードを調整する
