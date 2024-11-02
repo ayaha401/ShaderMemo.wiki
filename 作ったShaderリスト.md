@@ -190,6 +190,9 @@ Materialに設定されたShaderを利用してTextureを生成できるEditor�
 [ShaderPropertyClassGenerator](https://github.com/ayaha401/ShaderPropertyClassGenerator)<br>
 UnityのShaderのPropertyからクラスを自動生成するEditor拡張
 
+[CSTemplates](https://github.com/ayaha401/CSTemplates)<br>
+自作のUtilityクラスをダウンロードしたり、Editor拡張のテンプレートを作成したりするEditor拡張
+
 # その他のC#
 [VRCComponentRemover](https://github.com/ayaha401/VRCComponentRemover)<br>
 VRC用のアバターについたVRC関係のコンポーネントを全部消去する
