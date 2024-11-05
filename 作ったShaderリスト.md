@@ -190,15 +190,18 @@ Materialに設定されたShaderを利用してTextureを生成できるEditor�
 [ShaderPropertyClassGenerator](https://github.com/ayaha401/ShaderPropertyClassGenerator)<br>
 UnityのShaderのPropertyからクラスを自動生成するEditor拡張
 
-[CSTemplates](https://github.com/ayaha401/CSTemplates)<br>
-自作のUtilityクラスをダウンロードしたり、Editor拡張のテンプレートを作成したりするEditor拡張
-
 # その他のC#
 [VRCComponentRemover](https://github.com/ayaha401/VRCComponentRemover)<br>
 VRC用のアバターについたVRC関係のコンポーネントを全部消去する
 
 [PositionLerp](https://github.com/ayaha401/PositionLerp)<br>
 オブジェクトの位置をスライダーの割合で移動させるスクリプト
+
+[CSTemplates](https://github.com/ayaha401/CSTemplates)<br>
+自作のUtilityクラスをダウンロードしたり、Editor拡張のテンプレートを作成したりするEditor拡張
+
+[Unity-Extensions](https://github.com/ayaha401/Unity-Extensions)<br>
+Unityで使う拡張メソッドをまとめたクラス
 
 # NEORT
 [bamboo](https://neort.io/art/c1gj6b43p9f8fetmut20?index=15&origin=my_profile)<br>
