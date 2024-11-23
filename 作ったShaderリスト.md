@@ -30,6 +30,9 @@ SDFをまとめたメソッド
 GameObjectを扱うためのUtilityクラス
 
 # ShaderToy
+[Study-Emissive](https://www.shadertoy.com/view/MfVcWG)
+Emissionぽいことをする方法を勉強した
+
 [adjust-circle-fade](https://www.shadertoy.com/view/l33XWr)<br>
 円のフェードを調整する
 
