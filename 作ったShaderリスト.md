@@ -206,6 +206,15 @@ VRC用のアバターについたVRC関係のコンポーネントを全部消�
 [Unity-Extensions](https://github.com/ayaha401/Unity-Extensions)<br>
 Unityで使う拡張メソッドをまとめたクラス
 
+[MaterialUnusedPropertiesClear](https://github.com/ayaha401/MaterialUnusedPropertiesClear)<br>
+Unityでマテリアルに残った不要なプロパティを消すEditor拡張
+
+[ParticlePropertiesClear](https://github.com/ayaha401/ParticlePropertiesClear)<br>
+Unityでパーティクルシステムで使用しないモジュールから参照されているアセットを外すEditor拡張
+
+[MaterialDuplicator](https://github.com/ayaha401/MaterialDuplicatorEditor)<br>
+Unityでマテリアルにかかわってるテクスチャごと複製するツール
+
 # NEORT
 [bamboo](https://neort.io/art/c1gj6b43p9f8fetmut20?index=15&origin=my_profile)<br>
 テーマが『節』なので節を持った竹をレイマーチングで制作。 シェーダーを初めて3ヶ月の作品
