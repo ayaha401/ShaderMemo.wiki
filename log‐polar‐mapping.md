@@ -9,14 +9,14 @@ https://www.shadertoy.com/view/tfySzy
 
 ## ソースコード
 ``` GLSL
-vec2 logPolar(vec2 pos, float div, out float mul) 
+vec2 logPolar(vec2 pos, float scale, out float mul) 
 {
-    div /= PI;
+    scale /= PI;
     float r = length(pos);
     pos = vec2(log(r), atan(pos.y, pos.x));
 
-    pos *= div;
-    mul = r / div;
+    pos *= scale;
+    mul = r / scale;
    
     pos = fract(pos) - 0.5;
 
