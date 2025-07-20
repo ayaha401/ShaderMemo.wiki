@@ -103,6 +103,12 @@ RGBをHSVのVで調整するサンプル
 オーイシマサヨシ - 神或アルゴリズムを見て作った作品
 
 # ちょっとしたShader
+[Study-Unity-Soft-Shadow-VSM](https://github.com/ayaha401/Study-Unity-Soft-Shadow-VSM)<br>
+URP14でソフトシャドウをVSMという方法で実装した
+
+[Study-Unity-Soft-Shadow](https://github.com/ayaha401/Study-Unity-Soft-Shadow)<br>
+URP14でソフトシャドウをPCFという方法で実装した
+
 [VolumetricLightScattering](https://github.com/ayaha401/VolumetricLightScattering)<br>
 URP14で動くように作ったVolumetricLightScattering
 
