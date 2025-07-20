@@ -30,7 +30,13 @@ SDFをまとめたメソッド
 GameObjectを扱うためのUtilityクラス
 
 # ShaderToy
-[Study-Emissive](https://www.shadertoy.com/view/MfVcWG)
+[Study-log-polar-mapping](https://www.shadertoy.com/view/tfySzy)<br>
+log PolarMappingを勉強した
+
+[study-raymarching-shadow](https://www.shadertoy.com/view/t3V3D3)<br>
+レイマーチングでシャドウを作る方法を勉強した
+
+[Study-Emissive](https://www.shadertoy.com/view/MfVcWG)<br>
 Emissionぽいことをする方法を勉強した
 
 [adjust-circle-fade](https://www.shadertoy.com/view/l33XWr)<br>
