@@ -206,6 +206,9 @@ Materialに設定されたShaderを利用してTextureを生成できるEditor�
 UnityのShaderのPropertyからクラスを自動生成するEditor拡張
 
 # その他のC#
+[GameViewScreenshotEditor](https://github.com/ayaha401/GameViewScreenshotEditor)<br>
+GameViewのスクショを取れるEditor拡張
+
 [VRCComponentRemover](https://github.com/ayaha401/VRCComponentRemover)<br>
 VRC用のアバターについたVRC関係のコンポーネントを全部消去する
 
