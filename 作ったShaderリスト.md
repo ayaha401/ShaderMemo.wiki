@@ -109,6 +109,9 @@ RGBをHSVのVで調整するサンプル
 オーイシマサヨシ - 神或アルゴリズムを見て作った作品
 
 # ちょっとしたShader
+[Study-Triplanar-Mapping](https://github.com/ayaha401/Study-Triplanar-Mapping/tree/main)
+Triplanar MappingをUnityで実装した
+
 [Study-Unity-Soft-Shadow-VSM](https://github.com/ayaha401/Study-Unity-Soft-Shadow-VSM)<br>
 URP14でソフトシャドウをVSMという方法で実装した
 
