@@ -209,6 +209,9 @@ Materialに設定されたShaderを利用してTextureを生成できるEditor�
 UnityのShaderのPropertyからクラスを自動生成するEditor拡張
 
 # その他のC#
+[ClipFrameCopy](https://github.com/ayaha401/ClipFrameCopy)<br>
+Timeline上で選択したクリップの開始・終了フレーム数をクリップボードにコピーするEditor拡張
+
 [GameViewScreenshotEditor](https://github.com/ayaha401/GameViewScreenshotEditor)<br>
 GameViewのスクショを取れるEditor拡張
 
